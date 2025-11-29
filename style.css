@@ -1,0 +1,228 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Global */
+body {
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Header */
+header {
+  background: rgba(0, 0, 0, 0.7);
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+header h1 {
+  color: #00ffff;
+  font-size: 2em;
+  text-shadow: 0 0 12px #00e6ff;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+/* ACTIVE PAGE BUTTON GLOWS */
+nav button.active-btn {
+  background: #00eaff;
+  box-shadow: 0 0 10px #00eaff, 0 0 20px #00eaff;
+}
+
+nav button {
+  background: #00bcd4;
+  border: none;
+  margin: 5px;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: #00eaff;
+  transform: scale(1.08);
+}
+
+/* Section Backgrounds */
+.section {
+  background-image: var(--bg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 40px;
+  text-align: center;
+  animation: fadeInGlow 0.9s ease;
+}
+
+.section.active {
+  display: flex;
+}
+
+/* Glow Fade Animation */
+@keyframes fadeInGlow {
+  from {
+    opacity: 0;
+    filter: brightness(0.5);
+  }
+  to {
+    opacity: 1;
+    filter: brightness(1);
+  }
+}
+
+/* Glass Box */
+.glass-box {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 900px;
+  width: 90%;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.4);
+}
+
+.glass-box h2 {
+  color: #ffea00;
+  text-shadow: 0 0 10px #ffea00;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+}
+
+.glass-box p {
+  font-size: 1em;
+  margin-bottom: 20px;
+}
+
+/* Small logo */
+.small-logo {
+  width: 70px;
+  margin-bottom: 10px;
+  filter: drop-shadow(0 0 10px rgba(255,255,255,0.7));
+}
+
+/* HOME GALLERY – Small & Animated */
+.home-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: rgba(255,255,255,0.15);
+  border-radius: 12px;
+  overflow: hidden;
+  width: 240px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: 0.4s ease;
+}
+
+.card:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 18px #00eaff;
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.card-text {
+  padding: 12px;
+}
+
+/* SERVICE GRID */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+  justify-items: center;
+}
+
+.service-card {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 15px;
+  width: 100%;
+  max-width: 260px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  transition: 0.4s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 0 20px #ffea00;
+}
+
+.service-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Contact Form */
+form {
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+  margin-top: 10px;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+form button {
+  background: #ff9800;
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #ffb74d;
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+  background: rgba(0,0,0,0.8);
+  text-align: center;
+  padding: 15px;
+  color: white;
+}

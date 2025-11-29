@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart City Management Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Smart City Management Portal</h1>
+    <nav>
+      <button onclick="showSection('home')">Home</button>
+      <button onclick="showSection('admin')">Admin</button>
+      <button onclick="showSection('user')">User</button>
+      <button onclick="showSection('services')">Services</button>
+      <button onclick="showSection('contact')">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+<section id="home" class="section active" style="--bg:url('images/background.jpg')">
+  <div class="glass-box">
+    <h2>Welcome to Smart City Portal</h2>
+    <p>Empowering cities with digital innovation — manage resources, monitor infrastructure, and enhance citizen services.</p>
+
+    <div class="home-gallery">
+
+      <div class="card">
+        <img src="images/smart infrastructure.jpg" alt="Smart Infrastructure">
+        <div class="card-text">
+          <h3>Smart Infrastructure</h3>
+          <p>Connected technology for efficient city planning and operations.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/urban development.jpg" alt="Urban Development">
+        <div class="card-text">
+          <h3>Urban Development</h3>
+          <p>Building sustainable cities with intelligent resource management.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="images/digital management.jpg" alt="Digital Management">
+        <div class="card-text">
+          <h3>Digital Management</h3>
+          <p>Seamless digital governance connecting citizens and services.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ADMIN -->
+<section id="admin" class="section" style="--bg:url('images/background2.jpg')">
+  <div class="glass-box">
+    <h2>Admin Dashboard</h2>
+    <div class="center">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" class="small-logo">
+      <p class="role-desc">Admins oversee city infrastructure, monitor service performance, and ensure smooth digital governance.</p>
+    </div>
+    <ul>
+      <li>Update infrastructure data</li>
+      <li>Manage and verify service records</li>
+      <li>Analyze reports for improvements</li>
+    </ul>
+  </div>
+</section>
+
+<!-- USER -->
+<section id="user" class="section" style="--bg:url('images/background3.jpg')">
+  <div class="glass-box">
+    <h2>User Panel</h2>
+    <div class="center">
+      <img src="https://cdn-icons-png.flaticon.com/512/1077/1077012.png" class="small-logo">
+      <p class="role-desc">Users explore facilities, track city updates, and raise issues for quick solutions.</p>
+    </div>
+    <ul>
+      <li>Access and search city information</li>
+      <li>Submit feedback or complaints</li>
+      <li>Instant updates about amenities</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section" style="--bg:url('images/background5.2.jpg')">
+  <div class="glass-box">
+    <h2>Smart City Services</h2>
+
+    <div class="center">
+      <img src="images/smart infrastructure.jpg" class="small-logo">
+      <p class="role-desc">Technology-driven solutions for clean, safe, and efficient city living.</p>
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service-card">
+        <img src="images/waste management.jpg" alt="Waste Management">
+        <h3>Waste Management</h3>
+        <p>Automated collection and smart recycling systems.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="images/power grid.jpg" alt="Energy & Electricity">
+        <h3>Energy & Electricity</h3>
+        <p>Real-time power distribution and renewable usage tracking.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="images/health care.jpg" alt="Healthcare">
+        <h3>Healthcare & Safety</h3>
+        <p>Digital hospitals and AI-based emergency alerts.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="images/smart transport.jpg" alt="Transport">
+        <h3>Smart Transport</h3>
+        <p>Traffic prediction, smart parking, and eco-mobility.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section" style="--bg:url('images/contact.jpg')">
+  <div class="glass-box">
+    <h2>Contact Us</h2>
+    <p>Have a suggestion or need help? Reach out below.</p>
+
+    <form>
+      <label>Name:</label>
+      <input type="text" placeholder="Your Name">
+
+      <label>Message:</label>
+      <textarea rows="4" placeholder="Your Message..."></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2025 Smart City Portal | Designed by Samanvitha, Kavya, Rushitha</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
